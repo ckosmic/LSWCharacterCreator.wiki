@@ -1,0 +1,5 @@
+The Animation Properties window contains an editor used to borrow and change animations from existing LSW characters.  The textbox on the left contains all the animation properties as seen in the character's .txt file.  The right side contains two dropdowns and three buttons.  
+
+The first dropdown labeled "Character" is the character selector.  Select a character from here to populate the "Animation" dropdown.  From the Animation dropdown, select an animation.  The animations here either reside within the existing character's directory or the CHAR/COMMONANIMS directory.  
+
+The "Add Animation" button will copy the .AN3 and .BSA files from the selected character as well as the properties for that animation from the selected character's .txt file and add them to our character.  If you decide you want to remove an animation, delete the properties in the textbox and click "Clean Up Unused Animation Files" to remove the unused .AN3 and .BSA files.
